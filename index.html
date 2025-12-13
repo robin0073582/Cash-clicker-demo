@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cash Clicker Demo</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;margin:0;background:#f7f7f9}
+    #clicker{padding:16px 24px;font-size:20px;margin-top:12px}
+    #cash{font-size:20px;margin-top:6px}
+    .panel{background:white;padding:24px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06);text-align:center}
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>Cash Clicker Demo</h1>
+    <div id="cash">Cash: $0</div>
+    <button id="clicker">Click me</button>
+    <p style="color:#666;margin-top:12px;max-width:40ch">This is a minimal demo page to publish the game via GitHub Pages. Replace the contents with your full game files as needed.</p>
+  </div>
+
+  <script>
+    let cash = 0;
+    const cashEl = document.getElementById('cash');
+    document.getElementById('clicker').addEventListener('click', () => {
+      cash += 1;
+      cashEl.textContent = 'Cash: $' + cash;
+    });
+  </script>
+</body>
+</html>
